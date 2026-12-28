@@ -279,3 +279,17 @@ python3 tools/split_pdf.py 你的文档.pdf --chunk 20 --out doc_chunks
 **如果第三题答"是"，说明页码标注要求没执行到位，回去加严提示词。**
 
 **如果第四题答"否"，说明这套方法不适用于你的场景——告诉我是什么样的文档，我来改。**
+
+---
+
+## 更多作品
+
+本仓库是 [suantea 作品集](https://suantea.github.io/portfolio/) 的一部分。
+
+- [meeting-minutes-kit](https://github.com/suantea/meeting-minutes-kit) · 会议纪要三层提炼
+- [file-organizer](https://github.com/suantea/file-organizer) · 文件自动归档（可撤销）
+- [writing-checklist](https://github.com/suantea/writing-checklist) · AI 写作自检清单 + 体检脚本
+- [ai-tool-guide](https://github.com/suantea/ai-tool-guide) · AI 工具选型对照表
+- [tietie-virus](https://github.com/suantea/tietie-virus) · 防艾科普桌游 + 平衡仿真
+
+> 全部作品免费开源（MIT）。
