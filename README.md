@@ -2,6 +2,8 @@
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Python](https://img.shields.io/badge/python-3.8%2B-3776ab.svg) [![CI](https://github.com/suantea/ai-doc-kit/actions/workflows/test.yml/badge.svg)](https://github.com/suantea/ai-doc-kit/actions/workflows/test.yml) ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
+![demo](assets/demo.png)
+
 > 适用：50 页以上的报告、合同、说明书、论文、政策文件
 > 作者：自用 30+ 次后整理
 > 免费使用，可随意转发
